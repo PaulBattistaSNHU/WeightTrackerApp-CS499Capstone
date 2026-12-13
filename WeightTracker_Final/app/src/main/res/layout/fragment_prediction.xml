@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Prediction title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/weight_prediction"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Explanation -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/select_a_future_date_and_get_an_estimate_of_your_weight"
+            android:textSize="16sp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Selected prediction date -->
+        <TextView
+            android:id="@+id/predictionDateText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/no_date_selected"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Opens date picker -->
+        <Button
+            android:id="@+id/selectPredictionDateButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/select_prediction_date" />
+
+        <!-- Runs prediction algorithm -->
+        <Button
+            android:id="@+id/calculatePredictionButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/predict_weight"
+            android:layout_marginTop="12dp" />
+
+        <!-- Displays predicted weight -->
+        <TextView
+            android:id="@+id/predictionResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/predicted_weight"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="24dp" />
+
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Calculator title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Body Fat Calculator"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Formula selection -->
+        <RadioGroup
+            android:id="@+id/bodyFatFormulaGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:checkedButton="@+id/maleFormulaButton">
+
+            <RadioButton
+                android:id="@+id/maleFormulaButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Male" />
+
+            <RadioButton
+                android:id="@+id/femaleFormulaButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Female" />
+
+        </RadioGroup>
+
+        <!-- Height input -->
+        <EditText
+            android:id="@+id/heightInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Height (inches)"
+            android:inputType="numberDecimal" />
+
+        <!-- Waist input -->
+        <EditText
+            android:id="@+id/waistInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Waist (inches)"
+            android:inputType="numberDecimal" />
+
+        <!-- Neck input -->
+        <EditText
+            android:id="@+id/neckInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Neck (inches)"
+            android:inputType="numberDecimal" />
+
+        <!-- Hip input for female formula -->
+        <EditText
+            android:id="@+id/hipInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Hip (inches)"
+            android:inputType="numberDecimal"
+            android:visibility="gone" />
+
+        <!-- Calculate button -->
+        <Button
+            android:id="@+id/calculateBodyFatButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculate Body Fat"
+            android:layout_marginTop="20dp" />
+
+        <!-- Calculation result -->
+        <TextView
+            android:id="@+id/bodyFatResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Body Fat: --"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>

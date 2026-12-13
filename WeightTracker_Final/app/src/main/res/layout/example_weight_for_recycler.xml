@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="140dp"
+    android:layout_height="300dp"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="12dp"
+    android:layout_marginEnd="12dp"
+    android:background="@color/grey_blue">
+
+    <TextView
+        android:id="@+id/itemDateText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:text="@string/sampleDate"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/itemWeightText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textColor="@color/black"
+        android:text="@string/sampleWeight"
+        android:textSize="24sp" />
+
+    <Button
+        android:id="@+id/itemDeleteButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/deleteButton"
+        android:backgroundTint="@color/dark_blue"
+        android:textColor="@color/white"
+        android:layout_marginTop="12dp" />
+    <Button
+        android:id="@+id/itemEditButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:text="@string/edit"
+        android:backgroundTint="@color/dark_blue"
+
+        />
+
+</LinearLayout>

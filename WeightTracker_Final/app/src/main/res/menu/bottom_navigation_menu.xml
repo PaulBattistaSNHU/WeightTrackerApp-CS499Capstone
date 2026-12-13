@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_entries"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="@string/entries" />
+
+    <item
+        android:id="@+id/nav_graph"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="@string/graph" />
+
+    <item
+        android:id="@+id/nav_body_fat"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="@string/body_fat" />
+
+    <item
+        android:id="@+id/nav_prediction"
+        android:icon="@android:drawable/ic_menu_recent_history"
+        android:title="@string/prediction" />
+
+</menu>

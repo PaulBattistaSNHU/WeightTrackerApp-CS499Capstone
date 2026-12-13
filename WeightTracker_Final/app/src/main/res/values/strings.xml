@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">ProjectTwoPaulBattista</string>
+    <string name="app_title">Weight Tracker</string>
+    <string name="username_textHint">Username</string>
+    <string name="password_textHint">Password</string>
+    <string name="loginButton">Login</string>
+    <string name="createAccountButton">Create Account</string>
+    <string name="sampleDate">06/06/2026</string>
+    <string name="sampleWeight">185 lbs</string>
+    <string name="deleteButton">Delete</string>
+    <string name="weight_history">Weight History</string>
+    <string name="goal">Goal</string>
+    <string name="_150">150</string>
+    <string name="enter_your_weight">Enter Your Weight</string>
+    <string name="enter_weight">today\'s Weight</string>
+    <string name="enter_today_s_date">Enter Today\'s Date</string>
+    <string name="today_s_date">Today\'s Date</string>
+    <string name="submit">Submit</string>
+    <string name="keep_going">Keep Going?</string>
+    <string name="congratulations_you_reached_your_goal">Congratulations! You reached your goal!</string>
+    <string name="settings">Settings</string>
+    <string name="sms_notifications">SMS Notifications</string>
+    <string name="enable_sms_notifications_about_goal_weight">Enable SMS notifications about goal weight?</string>
+    <string name="sms_messages">SMS messages</string>
+    <string name="edit">Edit</string>
+    <string name="weight_entries">Weight Entries</string>
+    <string name="line_graph">Line Graph</string>
+    <string name="entries">Entries</string>
+    <string name="graph">Graph</string>
+    <string name="body_fat">Body Fat</string>
+    <string name="prediction">Prediction</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="weight_prediction">Weight Prediction</string>
+    <string name="select_a_future_date_and_get_an_estimate_of_your_weight">Select a future date and get an estimate of your weight</string>
+    <string name="no_date_selected">No date selected</string>
+    <string name="select_prediction_date">Select Prediction Date</string>
+    <string name="predict_weight">Predict Weight</string>
+    <string name="predicted_weight">Predicted Weight: --</string>
+</resources>
